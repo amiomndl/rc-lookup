@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: rc-lookup
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: CF_CLIENT_ID
+        value: CF1036793D90KD40141OC73DNOD3G
+      - key: CF_CLIENT_SECRET
+        value: cfsk_ma_prod_6657fa694ab51edc5a512b8f07e77ad5_adf2815f
